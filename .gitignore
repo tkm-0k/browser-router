@@ -1,0 +1,7 @@
+.DS_Store
+build.noindex/
+
+/browser-router.json
+/local.json
+.env*
+*.log

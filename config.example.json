@@ -1,0 +1,8 @@
+{
+  "default": { "bundleId": "com.apple.Safari" },
+  "expandShortUrls": false,
+  "hosts": {
+    "*.example.org": { "bundleId": "com.google.Chrome", "profile": "Default" },
+    "team.example.org": { "bundleId": "com.google.Chrome", "profile": "Profile 1" }
+  }
+}
